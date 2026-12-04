@@ -19,10 +19,10 @@
   },
   {
     "name": "Mark Rober",
-    "subs": 88.0,
+    "subs": 88.1,
     "country": "USA",
     "started": 2011,
-    "videos": 280,
+    "videos": 281,
     "gender": "Male",
     "niche": "Science"
   },
@@ -40,7 +40,7 @@
     "subs": 62.9,
     "country": "USA",
     "started": 2009,
-    "videos": 695,
+    "videos": 696,
     "gender": "Group",
     "niche": "Sports"
   },
@@ -139,7 +139,7 @@
     "subs": 19.8,
     "country": "USA",
     "started": 2008,
-    "videos": 4762,
+    "videos": 4764,
     "gender": "Group",
     "niche": "Comedy"
   },
@@ -157,7 +157,7 @@
     "subs": 16.9,
     "country": "Canada",
     "started": 2008,
-    "videos": 8027,
+    "videos": 8028,
     "gender": "Group",
     "niche": "Tech"
   },
