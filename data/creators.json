@@ -19,7 +19,7 @@
   },
   {
     "name": "Mark Rober",
-    "subs": 88.1,
+    "subs": 88.2,
     "country": "USA",
     "started": 2011,
     "videos": 282,
@@ -28,7 +28,7 @@
   },
   {
     "name": "Kurzgesagt – In a Nutshell",
-    "subs": 25.8,
+    "subs": 25.9,
     "country": "Germany",
     "started": 2013,
     "videos": 405,
@@ -85,7 +85,7 @@
     "subs": 31.1,
     "country": "Ireland",
     "started": 2007,
-    "videos": 5365,
+    "videos": 5366,
     "gender": "Male",
     "niche": "Gaming"
   },
@@ -139,7 +139,7 @@
     "subs": 19.8,
     "country": "USA",
     "started": 2008,
-    "videos": 4765,
+    "videos": 4766,
     "gender": "Group",
     "niche": "Comedy"
   },
@@ -157,7 +157,7 @@
     "subs": 16.9,
     "country": "Canada",
     "started": 2008,
-    "videos": 8031,
+    "videos": 8033,
     "gender": "Group",
     "niche": "Tech"
   },
