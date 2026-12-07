@@ -31,13 +31,13 @@
     "subs": 25.9,
     "country": "Germany",
     "started": 2013,
-    "videos": 405,
+    "videos": 406,
     "gender": "Group",
     "niche": "Science"
   },
   {
     "name": "Dude Perfect",
-    "subs": 62.9,
+    "subs": 63.0,
     "country": "USA",
     "started": 2009,
     "videos": 697,
@@ -85,7 +85,7 @@
     "subs": 31.1,
     "country": "Ireland",
     "started": 2007,
-    "videos": 5366,
+    "videos": 5365,
     "gender": "Male",
     "niche": "Gaming"
   },
@@ -103,7 +103,7 @@
     "subs": 21.5,
     "country": "USA",
     "started": 2008,
-    "videos": 1871,
+    "videos": 1872,
     "gender": "Male",
     "niche": "Tech"
   },
@@ -127,7 +127,7 @@
   },
   {
     "name": "David Dobrik",
-    "subs": 17.2,
+    "subs": 17.1,
     "country": "USA",
     "started": 2014,
     "videos": 577,
@@ -139,7 +139,7 @@
     "subs": 19.8,
     "country": "USA",
     "started": 2008,
-    "videos": 4766,
+    "videos": 4767,
     "gender": "Group",
     "niche": "Comedy"
   },
@@ -157,7 +157,7 @@
     "subs": 16.9,
     "country": "Canada",
     "started": 2008,
-    "videos": 8033,
+    "videos": 8036,
     "gender": "Group",
     "niche": "Tech"
   },
@@ -175,7 +175,7 @@
     "subs": 15.4,
     "country": "Netherlands",
     "started": 2008,
-    "videos": 961,
+    "videos": 962,
     "gender": "Female",
     "niche": "Beauty"
   }
