@@ -22,7 +22,7 @@
     "subs": 88.2,
     "country": "USA",
     "started": 2011,
-    "videos": 283,
+    "videos": 285,
     "gender": "Male",
     "niche": "Science"
   },
@@ -40,7 +40,7 @@
     "subs": 63.0,
     "country": "USA",
     "started": 2009,
-    "videos": 700,
+    "videos": 701,
     "gender": "Group",
     "niche": "Sports"
   },
@@ -49,7 +49,7 @@
     "subs": 39.0,
     "country": "USA",
     "started": 2012,
-    "videos": 5964,
+    "videos": 5965,
     "gender": "Male",
     "niche": "Gaming"
   },
@@ -121,7 +121,7 @@
     "subs": 14.2,
     "country": "Canada",
     "started": 2010,
-    "videos": 1372,
+    "videos": 1374,
     "gender": "Female",
     "niche": "Comedy"
   },
@@ -136,10 +136,10 @@
   },
   {
     "name": "Good Mythical Morning",
-    "subs": 19.8,
+    "subs": 19.9,
     "country": "USA",
     "started": 2008,
-    "videos": 4772,
+    "videos": 4774,
     "gender": "Group",
     "niche": "Comedy"
   },
@@ -148,16 +148,16 @@
     "subs": 27.2,
     "country": "USA",
     "started": 2005,
-    "videos": 2356,
+    "videos": 2357,
     "gender": "Group",
     "niche": "Comedy"
   },
   {
     "name": "Linus Tech Tips",
-    "subs": 16.9,
+    "subs": 17.0,
     "country": "Canada",
     "started": 2008,
-    "videos": 8041,
+    "videos": 8043,
     "gender": "Group",
     "niche": "Tech"
   },
@@ -166,7 +166,7 @@
     "subs": 23.6,
     "country": "USA",
     "started": 2015,
-    "videos": 765,
+    "videos": 766,
     "gender": "Male",
     "niche": "Beauty"
   },
