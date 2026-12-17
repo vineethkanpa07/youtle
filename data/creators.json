@@ -4,7 +4,7 @@
     "subs": 531.0,
     "country": "USA",
     "started": 2012,
-    "videos": 1021,
+    "videos": 1022,
     "gender": "Male",
     "niche": "Stunts"
   },
@@ -19,7 +19,7 @@
   },
   {
     "name": "Mark Rober",
-    "subs": 88.5,
+    "subs": 88.6,
     "country": "USA",
     "started": 2011,
     "videos": 286,
@@ -40,7 +40,7 @@
     "subs": 63.0,
     "country": "USA",
     "started": 2009,
-    "videos": 705,
+    "videos": 706,
     "gender": "Group",
     "niche": "Sports"
   },
@@ -103,7 +103,7 @@
     "subs": 21.5,
     "country": "USA",
     "started": 2008,
-    "videos": 1873,
+    "videos": 1874,
     "gender": "Male",
     "niche": "Tech"
   },
@@ -139,7 +139,7 @@
     "subs": 19.9,
     "country": "USA",
     "started": 2008,
-    "videos": 4780,
+    "videos": 4782,
     "gender": "Group",
     "niche": "Comedy"
   },
@@ -157,7 +157,7 @@
     "subs": 17.0,
     "country": "Canada",
     "started": 2008,
-    "videos": 8047,
+    "videos": 8048,
     "gender": "Group",
     "niche": "Tech"
   },
@@ -175,7 +175,7 @@
     "subs": 15.4,
     "country": "Netherlands",
     "started": 2008,
-    "videos": 962,
+    "videos": 963,
     "gender": "Female",
     "niche": "Beauty"
   }
