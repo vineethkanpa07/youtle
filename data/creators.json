@@ -4,7 +4,7 @@
     "subs": 531.0,
     "country": "USA",
     "started": 2012,
-    "videos": 1023,
+    "videos": 1024,
     "gender": "Male",
     "niche": "Stunts"
   },
@@ -19,7 +19,7 @@
   },
   {
     "name": "Mark Rober",
-    "subs": 88.9,
+    "subs": 89.0,
     "country": "USA",
     "started": 2011,
     "videos": 286,
@@ -40,7 +40,7 @@
     "subs": 63.0,
     "country": "USA",
     "started": 2009,
-    "videos": 707,
+    "videos": 709,
     "gender": "Group",
     "niche": "Sports"
   },
@@ -49,7 +49,7 @@
     "subs": 39.0,
     "country": "USA",
     "started": 2012,
-    "videos": 5966,
+    "videos": 5967,
     "gender": "Male",
     "niche": "Gaming"
   },
@@ -73,7 +73,7 @@
   },
   {
     "name": "KSI",
-    "subs": 19.3,
+    "subs": 19.4,
     "country": "UK",
     "started": 2011,
     "videos": 1561,
@@ -103,7 +103,7 @@
     "subs": 21.5,
     "country": "USA",
     "started": 2008,
-    "videos": 1875,
+    "videos": 1874,
     "gender": "Male",
     "niche": "Tech"
   },
@@ -139,7 +139,7 @@
     "subs": 19.9,
     "country": "USA",
     "started": 2008,
-    "videos": 4784,
+    "videos": 4785,
     "gender": "Group",
     "niche": "Comedy"
   },
@@ -157,7 +157,7 @@
     "subs": 17.0,
     "country": "Canada",
     "started": 2008,
-    "videos": 8052,
+    "videos": 8053,
     "gender": "Group",
     "niche": "Tech"
   },
