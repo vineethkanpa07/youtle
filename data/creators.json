@@ -19,7 +19,7 @@
   },
   {
     "name": "Mark Rober",
-    "subs": 89.1,
+    "subs": 89.2,
     "country": "USA",
     "started": 2011,
     "videos": 286,
@@ -40,7 +40,7 @@
     "subs": 63.0,
     "country": "USA",
     "started": 2009,
-    "videos": 711,
+    "videos": 712,
     "gender": "Group",
     "niche": "Sports"
   },
@@ -49,7 +49,7 @@
     "subs": 39.0,
     "country": "USA",
     "started": 2012,
-    "videos": 5968,
+    "videos": 5969,
     "gender": "Male",
     "niche": "Gaming"
   },
@@ -76,7 +76,7 @@
     "subs": 19.4,
     "country": "UK",
     "started": 2011,
-    "videos": 1561,
+    "videos": 1562,
     "gender": "Male",
     "niche": "Gaming"
   },
@@ -103,7 +103,7 @@
     "subs": 21.5,
     "country": "USA",
     "started": 2008,
-    "videos": 1875,
+    "videos": 1876,
     "gender": "Male",
     "niche": "Tech"
   },
@@ -121,7 +121,7 @@
     "subs": 14.1,
     "country": "Canada",
     "started": 2010,
-    "videos": 1380,
+    "videos": 1381,
     "gender": "Female",
     "niche": "Comedy"
   },
@@ -139,7 +139,7 @@
     "subs": 19.9,
     "country": "USA",
     "started": 2008,
-    "videos": 4786,
+    "videos": 4787,
     "gender": "Group",
     "niche": "Comedy"
   },
@@ -157,7 +157,7 @@
     "subs": 17.0,
     "country": "Canada",
     "started": 2008,
-    "videos": 8053,
+    "videos": 8055,
     "gender": "Group",
     "niche": "Tech"
   },
@@ -175,7 +175,7 @@
     "subs": 15.4,
     "country": "Netherlands",
     "started": 2008,
-    "videos": 963,
+    "videos": 964,
     "gender": "Female",
     "niche": "Beauty"
   }
