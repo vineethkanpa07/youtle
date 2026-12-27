@@ -1,10 +1,10 @@
 [
   {
     "name": "MrBeast",
-    "subs": 532.0,
+    "subs": 533.0,
     "country": "USA",
     "started": 2012,
-    "videos": 1024,
+    "videos": 1025,
     "gender": "Male",
     "niche": "Stunts"
   },
@@ -19,7 +19,7 @@
   },
   {
     "name": "Mark Rober",
-    "subs": 89.5,
+    "subs": 89.6,
     "country": "USA",
     "started": 2011,
     "videos": 287,
@@ -40,7 +40,7 @@
     "subs": 63.0,
     "country": "USA",
     "started": 2009,
-    "videos": 715,
+    "videos": 716,
     "gender": "Group",
     "niche": "Sports"
   },
@@ -157,7 +157,7 @@
     "subs": 17.0,
     "country": "Canada",
     "started": 2008,
-    "videos": 8059,
+    "videos": 8060,
     "gender": "Group",
     "niche": "Tech"
   },
@@ -166,7 +166,7 @@
     "subs": 23.6,
     "country": "USA",
     "started": 2015,
-    "videos": 771,
+    "videos": 769,
     "gender": "Male",
     "niche": "Beauty"
   },
