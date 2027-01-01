@@ -13,16 +13,16 @@
     "subs": 109.0,
     "country": "Japan",
     "started": 2010,
-    "videos": 4671,
+    "videos": 4672,
     "gender": "Male",
     "niche": "Commentary"
   },
   {
     "name": "Mark Rober",
-    "subs": 89.9,
+    "subs": 90.0,
     "country": "USA",
     "started": 2011,
-    "videos": 287,
+    "videos": 288,
     "gender": "Male",
     "niche": "Science"
   },
@@ -40,7 +40,7 @@
     "subs": 63.0,
     "country": "USA",
     "started": 2009,
-    "videos": 718,
+    "videos": 719,
     "gender": "Group",
     "niche": "Sports"
   },
@@ -139,7 +139,7 @@
     "subs": 19.9,
     "country": "USA",
     "started": 2008,
-    "videos": 4792,
+    "videos": 4793,
     "gender": "Group",
     "niche": "Comedy"
   },
@@ -148,7 +148,7 @@
     "subs": 27.2,
     "country": "USA",
     "started": 2005,
-    "videos": 2365,
+    "videos": 2366,
     "gender": "Group",
     "niche": "Comedy"
   },
@@ -157,7 +157,7 @@
     "subs": 17.0,
     "country": "Canada",
     "started": 2008,
-    "videos": 8063,
+    "videos": 8067,
     "gender": "Group",
     "niche": "Tech"
   },
